@@ -12,3 +12,6 @@ Repository Structure
 6. Project Testing
 7. Project Documentation
 8. Project Demonstration
+
+Team members who contributed to this project:
+Ishwarya Jasmine(Team Lead),Tholem Manga Sree

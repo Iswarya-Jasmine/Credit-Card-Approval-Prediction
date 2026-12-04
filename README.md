@@ -14,4 +14,4 @@ Repository Structure
 8. Project Demonstration
 
 Team members who contributed to this project:
-Ishwarya Jasmine(Team Lead),Tholem Manga Sree
+Iswarya Jasmine(Team Lead),Tholem Manga Sree
